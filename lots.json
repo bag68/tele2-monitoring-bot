@@ -1,0 +1,96 @@
+{
+  "active": [
+    {
+      "url": "https://t2.ru/stock-exchange/internet?lotId=-4224987525768202303",
+      "lot": {
+        "id": "-4224987525768202303",
+        "seller": {
+          "name": null,
+          "emojis": []
+        },
+        "trafficType": "data",
+        "volume": {
+          "value": 28,
+          "uom": "gb"
+        },
+        "cost": {
+          "amount": 700.0,
+          "currency": "rub"
+        },
+        "commission": {
+          "amount": 0.0,
+          "currency": "rub"
+        },
+        "status": "active",
+        "creationDate": "2025-10-05T11:35:25.174+03:00",
+        "expirationDate": "2025-10-07T00:00:00+03:00",
+        "statusChangeDate": "2025-10-05T11:35:25.174+03:00",
+        "my": false,
+        "hash": "257332475043973894",
+        "isPremium": false
+      }
+    }
+  ],
+  "bought": [
+    {
+      "url": "https://t2.ru/stock-exchange/internet?lotId=-5516757779643926097",
+      "lot": {
+        "id": "-5516757779643926097",
+        "seller": {
+          "name": "Геннадий",
+          "emojis": []
+        },
+        "trafficType": "voice",
+        "volume": {
+          "value": 400,
+          "uom": "min"
+        },
+        "cost": {
+          "amount": 600.0,
+          "currency": "rub"
+        },
+        "commission": {
+          "amount": 0.0,
+          "currency": "rub"
+        },
+        "status": "bought",
+        "creationDate": "2025-10-04T14:30:27.504+03:00",
+        "expirationDate": "2025-10-21T00:00:00+03:00",
+        "statusChangeDate": "2025-10-04T21:53:25.189+03:00",
+        "my": false,
+        "hash": "-4826553842221231744",
+        "isPremium": false
+      }
+    },
+    {
+      "url": "https://t2.ru/stock-exchange/internet?lotId=8193301170799479895",
+      "lot": {
+        "id": "8193301170799479895",
+        "seller": {
+          "name": "Геннадий",
+          "emojis": []
+        },
+        "trafficType": "data",
+        "volume": {
+          "value": 16,
+          "uom": "gb"
+        },
+        "cost": {
+          "amount": 400.0,
+          "currency": "rub"
+        },
+        "commission": {
+          "amount": 0.0,
+          "currency": "rub"
+        },
+        "status": "bought",
+        "creationDate": "2025-10-04T14:32:09.216+03:00",
+        "expirationDate": "2025-10-21T00:00:00+03:00",
+        "statusChangeDate": "2025-10-04T21:52:53.836+03:00",
+        "my": false,
+        "hash": "-6223432368604437205",
+        "isPremium": false
+      }
+    }
+  ]
+}
